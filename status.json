@@ -1,0 +1,111 @@
+{
+ "collected_at": "2026-12-05T20:29:02+09:00",
+ "run": {
+  "event": "schedule",
+  "run_id": "47514663989",
+  "started_at": "2026-12-05T20:29:02+09:00",
+  "finished_at": "2026-12-05T20:33:04+09:00",
+  "scheduled_slot": "2026-12-05T20:00:00+09:00",
+  "start_delay_min": 29.0
+ },
+ "schedule": {
+  "kst_hours": [
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "quiet_hours": {
+   "start": 22,
+   "end": 7
+  },
+  "stale_hours": 3,
+  "next_run": "2026-12-05T22:00:00+09:00"
+ },
+ "has_naver_keys": true,
+ "new_articles": 19798,
+ "total_articles": 53439,
+ "article_files_mb": 35.1,
+ "processing": {
+  "articles_in": 53439,
+  "excluded": {
+   "해외 기사": 46,
+   "해외 매체": 251,
+   "해외 지명·지수": 233,
+   "기사 아닌 페이지": 124,
+   "해외 개발·사업 소식": 1009
+  },
+  "excluded_examples": {
+   "해외 기사": "TIKR.com: Better Dividend Stock: ONEOK vs. BP",
+   "해외 매체": "Vietnam.vn: 통낫 산업단지의 기술 기반 시설 건설이 시작되었습니다.",
+   "해외 지명·지수": "위키트리: 바이낸스 방콕 트레이딩 마스터, 90분 승부에 17만 달러…4위부터는 상",
+   "기사 아닌 페이지": "국제뉴스: 박함윗 성동구의원, 수의계약 공정성·행사 예산 집중 점검",
+   "해외 개발·사업 소식": "국제뉴스: [자그레브] 아드벤트 자그레브 개막 전야 유럽 광장 크리스마스 마켓 즐."
+  },
+  "articles_used": 52785,
+  "issue_groups": 40783,
+  "issues_out": 517,
+  "seconds": 69.1,
+  "packet_warnings": 0
+ },
+ "sources": [
+  {
+   "id": "naver_news",
+   "name": "네이버 뉴스",
+   "status": "ok",
+   "count": 17200,
+   "calls": 172,
+   "message": "직전 수집 9시간 전(밤사이·실행 누락) — 빈 시간 기사까지 키워드당 100건",
+   "seconds": 104.2,
+   "last_success": "2026-12-05T20:29:02+09:00"
+  },
+  {
+   "id": "korea_briefing",
+   "name": "정책브리핑",
+   "status": "ok",
+   "count": 900,
+   "calls": 9,
+   "message": "",
+   "seconds": 17.5,
+   "last_success": "2026-12-05T20:29:02+09:00"
+  },
+  {
+   "id": "google_news",
+   "name": "구글 뉴스",
+   "status": "partial",
+   "count": 1698,
+   "calls": 26,
+   "message": "구글이 요청을 막음(HTTP 429) — 21:29 까지 쉬고 다시 시도",
+   "seconds": 47.6,
+   "last_success": "2026-12-05T20:29:02+09:00"
+  },
+  {
+   "id": "blog_rss",
+   "name": "내 블로그",
+   "status": "ok",
+   "count": 50,
+   "calls": 1,
+   "message": "",
+   "seconds": 1.3,
+   "last_success": "2026-12-05T20:29:02+09:00"
+  },
+  {
+   "id": "datalab",
+   "name": "검색 추이(데이터랩)",
+   "status": "ok",
+   "count": 2403,
+   "calls": 4,
+   "message": "정기 조회 4회 (오늘 12회)",
+   "seconds": 0,
+   "last_success": "2026-12-05T20:29:02+09:00"
+  }
+ ],
+ "failed_sources": [
+  "구글 뉴스"
+ ]
+}
