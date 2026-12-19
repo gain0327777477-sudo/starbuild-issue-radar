@@ -1,0 +1,111 @@
+{
+ "collected_at": "2026-12-20T02:27:51+09:00",
+ "run": {
+  "event": "schedule",
+  "run_id": "50517312902",
+  "started_at": "2026-12-20T02:27:51+09:00",
+  "finished_at": "2026-12-20T02:32:49+09:00",
+  "scheduled_slot": "2026-12-19T22:00:00+09:00",
+  "start_delay_min": 267.9
+ },
+ "schedule": {
+  "kst_hours": [
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "quiet_hours": {
+   "start": 22,
+   "end": 7
+  },
+  "stale_hours": 3,
+  "next_run": "2026-12-20T06:00:00+09:00"
+ },
+ "has_naver_keys": true,
+ "new_articles": 11822,
+ "total_articles": 59796,
+ "article_files_mb": 39.3,
+ "processing": {
+  "articles_in": 59796,
+  "excluded": {
+   "해외 매체": 218,
+   "해외 지명·지수": 369,
+   "기사 아닌 페이지": 213,
+   "해외 기사": 8,
+   "해외 개발·사업 소식": 1372
+  },
+  "excluded_examples": {
+   "해외 매체": "Vietnam.vn: 2026년 포 데이 마지막 밤: 여전히 많은 사람들이 맛있는 포를 즐기기",
+   "해외 지명·지수": "토요경제: 삼성전자·LG전자·삼성전기, 베트남 관세 분수령…美 무역협정 서명 예..",
+   "기사 아닌 페이지": "아주경제: AI 인재 부족하다는데…채용공고 5건 중 4건은 '경력직' 요구",
+   "해외 기사": "koreajoongangdaily.com: More migrants, but less government respo",
+   "해외 개발·사업 소식": "파이낸셜뉴스: 트럼프·시진핑, 마이애미서 15일 만찬…中, 회담 앞두고 미국산 수수 대"
+  },
+  "articles_used": 58988,
+  "issue_groups": 45370,
+  "issues_out": 537,
+  "seconds": 85.2,
+  "packet_warnings": 1
+ },
+ "sources": [
+  {
+   "id": "naver_news",
+   "name": "네이버 뉴스",
+   "status": "ok",
+   "count": 8600,
+   "calls": 172,
+   "message": "",
+   "seconds": 126.2,
+   "last_success": "2026-12-20T02:27:51+09:00"
+  },
+  {
+   "id": "korea_briefing",
+   "name": "정책브리핑",
+   "status": "ok",
+   "count": 900,
+   "calls": 9,
+   "message": "",
+   "seconds": 17.5,
+   "last_success": "2026-12-20T02:27:51+09:00"
+  },
+  {
+   "id": "google_news",
+   "name": "구글 뉴스",
+   "status": "partial",
+   "count": 2322,
+   "calls": 35,
+   "message": "구글이 요청을 막음(HTTP 429) — 03:27 까지 쉬고 다시 시도",
+   "seconds": 64.9,
+   "last_success": "2026-12-20T02:27:51+09:00"
+  },
+  {
+   "id": "blog_rss",
+   "name": "내 블로그",
+   "status": "ok",
+   "count": 50,
+   "calls": 1,
+   "message": "",
+   "seconds": 1.6,
+   "last_success": "2026-12-20T02:27:51+09:00"
+  },
+  {
+   "id": "datalab",
+   "name": "검색 추이(데이터랩)",
+   "status": "ok",
+   "count": 1867,
+   "calls": 4,
+   "message": "정기 조회 4회 (오늘 4회)",
+   "seconds": 0,
+   "last_success": "2026-12-20T02:27:51+09:00"
+  }
+ ],
+ "failed_sources": [
+  "구글 뉴스"
+ ]
+}
