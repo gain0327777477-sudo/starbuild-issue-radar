@@ -1,0 +1,111 @@
+{
+ "collected_at": "2026-12-26T15:57:54+09:00",
+ "run": {
+  "event": "schedule",
+  "run_id": "51912306254",
+  "started_at": "2026-12-26T15:57:54+09:00",
+  "finished_at": "2026-12-26T16:02:21+09:00",
+  "scheduled_slot": "2026-12-26T14:00:00+09:00",
+  "start_delay_min": 117.9
+ },
+ "schedule": {
+  "kst_hours": [
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "quiet_hours": {
+   "start": 22,
+   "end": 7
+  },
+  "stale_hours": 3,
+  "next_run": "2026-12-26T16:00:00+09:00"
+ },
+ "has_naver_keys": true,
+ "new_articles": 19730,
+ "total_articles": 61027,
+ "article_files_mb": 40.0,
+ "processing": {
+  "articles_in": 61027,
+  "excluded": {
+   "해외 매체": 301,
+   "해외 지명·지수": 384,
+   "기사 아닌 페이지": 174,
+   "해외 기사": 15,
+   "해외 개발·사업 소식": 1102
+  },
+  "excluded_examples": {
+   "해외 매체": "Vietnam.vn: 푸꾸옥시는 2027년 APEC 회의를 앞두고 국제 관광객을 응대하는 2,",
+   "해외 지명·지수": "아시아엔: [아시아 오늘의 역사·12.20] 베트남 민족해방전선 결성(1960)·섬",
+   "기사 아닌 페이지": "인천시: 인천시장 박찬대>말과글 > [26.12.02] 2026 인천광역시새마을지",
+   "해외 기사": "Vietnam.vn: Tổ chức đấu giá ba mỏ khoáng, nước nóng ",
+   "해외 개발·사업 소식": "비건뉴스: “갯벌 위 기둥집”…홍콩 타이오 해안 산책로"
+  },
+  "articles_used": 60153,
+  "issue_groups": 46017,
+  "issues_out": 511,
+  "seconds": 81.2,
+  "packet_warnings": 1
+ },
+ "sources": [
+  {
+   "id": "naver_news",
+   "name": "네이버 뉴스",
+   "status": "ok",
+   "count": 17200,
+   "calls": 172,
+   "message": "직전 수집 6시간 전(밤사이·실행 누락) — 빈 시간 기사까지 키워드당 100건",
+   "seconds": 102.1,
+   "last_success": "2026-12-26T15:57:54+09:00"
+  },
+  {
+   "id": "korea_briefing",
+   "name": "정책브리핑",
+   "status": "ok",
+   "count": 732,
+   "calls": 9,
+   "message": "",
+   "seconds": 16.0,
+   "last_success": "2026-12-26T15:57:54+09:00"
+  },
+  {
+   "id": "google_news",
+   "name": "구글 뉴스",
+   "status": "partial",
+   "count": 1798,
+   "calls": 34,
+   "message": "구글이 요청을 막음(HTTP 429) — 16:57 까지 쉬고 다시 시도",
+   "seconds": 64.1,
+   "last_success": "2026-12-26T15:57:54+09:00"
+  },
+  {
+   "id": "blog_rss",
+   "name": "내 블로그",
+   "status": "ok",
+   "count": 50,
+   "calls": 1,
+   "message": "",
+   "seconds": 1.2,
+   "last_success": "2026-12-26T15:57:54+09:00"
+  },
+  {
+   "id": "datalab",
+   "name": "검색 추이(데이터랩)",
+   "status": "ok",
+   "count": 1106,
+   "calls": 4,
+   "message": "정기 조회 4회 (오늘 12회)",
+   "seconds": 0,
+   "last_success": "2026-12-26T15:57:54+09:00"
+  }
+ ],
+ "failed_sources": [
+  "구글 뉴스"
+ ]
+}
