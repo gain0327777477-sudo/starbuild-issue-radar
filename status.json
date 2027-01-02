@@ -1,0 +1,111 @@
+{
+ "collected_at": "2027-01-03T02:14:56+09:00",
+ "run": {
+  "event": "schedule",
+  "run_id": "53330376097",
+  "started_at": "2027-01-03T02:14:56+09:00",
+  "finished_at": "2027-01-03T02:19:09+09:00",
+  "scheduled_slot": "2027-01-02T22:00:00+09:00",
+  "start_delay_min": 254.9
+ },
+ "schedule": {
+  "kst_hours": [
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "quiet_hours": {
+   "start": 22,
+   "end": 7
+  },
+  "stale_hours": 3,
+  "next_run": "2027-01-03T06:00:00+09:00"
+ },
+ "has_naver_keys": true,
+ "new_articles": 17200,
+ "total_articles": 59163,
+ "article_files_mb": 38.8,
+ "processing": {
+  "articles_in": 59163,
+  "excluded": {
+   "해외 지명·지수": 363,
+   "해외 매체": 273,
+   "기사 아닌 페이지": 165,
+   "해외 기사": 25,
+   "해외 개발·사업 소식": 950
+  },
+  "excluded_examples": {
+   "해외 지명·지수": "한국NGO신문: 경주시 공무원, 계절근로자 데리러 캄보디아 갔다가 '인신매매 혐의'로..",
+   "해외 매체": "Laodong.vn: VietinBank 최고 금리, 2억 동 예금 시 3,300만 동 이자 ",
+   "기사 아닌 페이지": "동양일보: 충북개발공사, 특정감사서 22건 지적…채용·계약·산단 추진 '부실'",
+   "해외 기사": "대한민국 정책브리핑: Strengthening Safety for Children and So",
+   "해외 개발·사업 소식": "글로벌이코노믹: 정전 경고 커진 미국 전력망, 아마존과 비스트라가 소형 원전 짓는다"
+  },
+  "articles_used": 58337,
+  "issue_groups": 45371,
+  "issues_out": 538,
+  "seconds": 107.6,
+  "packet_warnings": 0
+ },
+ "sources": [
+  {
+   "id": "naver_news",
+   "name": "네이버 뉴스",
+   "status": "ok",
+   "count": 17200,
+   "calls": 172,
+   "message": "직전 수집 7시간 전(밤사이·실행 누락) — 빈 시간 기사까지 키워드당 100건",
+   "seconds": 140.6,
+   "last_success": "2027-01-03T02:14:56+09:00"
+  },
+  {
+   "id": "korea_briefing",
+   "name": "정책브리핑",
+   "status": "failed",
+   "count": 0,
+   "calls": 0,
+   "message": "구글이 요청을 막음(HTTP 429) — 03:14 까지 쉬고 다시 시도",
+   "seconds": 0.4,
+   "last_success": "2027-01-02T18:52:36+09:00"
+  },
+  {
+   "id": "google_news",
+   "name": "구글 뉴스",
+   "status": "skipped",
+   "count": 0,
+   "calls": 0,
+   "message": "구글이 잠시 막아서 쉬는 중 — 03:14 이후 다시 시도",
+   "seconds": 0.0,
+   "last_success": "2027-01-02T18:52:36+09:00"
+  },
+  {
+   "id": "blog_rss",
+   "name": "내 블로그",
+   "status": "ok",
+   "count": 50,
+   "calls": 1,
+   "message": "",
+   "seconds": 1.6,
+   "last_success": "2027-01-03T02:14:56+09:00"
+  },
+  {
+   "id": "datalab",
+   "name": "검색 추이(데이터랩)",
+   "status": "ok",
+   "count": 1746,
+   "calls": 4,
+   "message": "정기 조회 4회 (오늘 4회)",
+   "seconds": 0,
+   "last_success": "2027-01-03T02:14:56+09:00"
+  }
+ ],
+ "failed_sources": [
+  "정책브리핑"
+ ]
+}
